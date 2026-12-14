@@ -1,0 +1,19 @@
++-------------------------------------------------------------------------------------
+|    description:: Individual_agent class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+
+|
+| An Agent that is an individual, often understood as a 'person'.
+|
+abstract class Individual_actor
+    is_a Actor
+
+end
+

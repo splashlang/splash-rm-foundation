@@ -1,0 +1,28 @@
++-------------------------------------------------------------------------------------
+|    description:: Observation class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| Kind of Observation made directly on the subject. Subject state may be recorded, where it
+| is necessary to interpret the primary data properly,
+|
+abstract class Measurement
+    is_a Observation
+
+feature_group("attributes")
+
+    |
+    | Subject state, i.e. variables that may affect interpretation of the primary data.
+    |
+    prop state : List<Locatable> ;
+
+end
+

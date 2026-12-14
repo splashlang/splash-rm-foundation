@@ -1,0 +1,23 @@
++-------------------------------------------------------------------------------------
+|    description:: Object_aggregate class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| Kind of aggregate representing a manufacturing lot, i.e. the output of a
+| single manufacturing run, such that the characteristics of the created
+| artifacts are assumed identical within the lot, but potentially varying
+| from any other lot.
+|
+class Manufacturing_lot
+    is_a Object_aggregate
+
+end
+

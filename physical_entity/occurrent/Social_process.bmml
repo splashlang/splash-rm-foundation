@@ -1,0 +1,38 @@
++-------------------------------------------------------------------------------------
+|    description:: Process class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| Social Processes have at a minimum the involvement of an Agent. They usually
+| have a purpose, but chance social interactions can also occur.
+| We assume here that there may be two kinds of Material entities involved:
+|
+| * 'participants': agents, i.e. autonomous actors with agency;
+| * 'resources': material entities that are 'used' in some way by the participants.
+|
+| This is mainly done to distinguish between the two types of involvement in the same
+| way as an organisation manages HR separate from consumables and capital costs.
+|
+abstract class Social_process
+    is_a Process
+
+feature_group("attributes")
+
+    |
+    | Use of Resources in process. In descendant classes, specific kinds of Resource_use
+    | may be added, so this property becomes a residual container for all other
+    | resource uses not specifically modelled by such properties.
+    |
+    prop resources : List<Resource_use> ;
+
+end
+
+

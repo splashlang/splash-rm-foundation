@@ -1,0 +1,37 @@
++-------------------------------------------------------------------------------------
+|    description:: Material_location class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| Near synonym for BFO: Continuant fiat boundary, defined as follows:
+| --------
+| DEFINITION: b is a continuant fiat boundary = Def. b is an immaterial entity that is of zero,
+| one or two dimensions, which does not include a spatial region as part, and whose location is
+| defined in relation to some material entity. [029-001].
+|
+| AXIOM: Every continuant fiat boundary is located at some spatial region at every time at which
+| it exists (but not necessarily at the same spatial region from one time to the next) [XXX-001].
+| --------
+| SPLASH diverges from BFO, such that a Material location is considered a Materially-dependent
+| entity, not an Immaterial entity as per BFO, even though locations are indeed 'immaterial'.
+|
+abstract class Material_location
+    is_a Materially_dependent_entity
+
+feature_group("attributes")
+
+    |
+    | Material entity kind of which this location is an immaterial part.
+    |
+    prop reference_entity : Material_entity ;
+
+end
+

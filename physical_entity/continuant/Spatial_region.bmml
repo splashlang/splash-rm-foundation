@@ -1,0 +1,36 @@
++-------------------------------------------------------------------------------------
+|    description:: Spatial_region class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| Kind-level class for Spatial regions, which are materially independent. Synonym for BFO: Spatial region,
+| defined as:
+| --------
+| ELUCIDATION: A spatial region is a continuant entity that is a continuant_part_of space R as defined relative
+| to some frame R. [035-001]
+|
+| AXIOM: All continuant parts of spatial regions are spatial regions. [036-001]
+| AXIOM: Every material entity is located at some three-dimensional spatial region at every time at which it
+| exists [XXX-001]
+|
+| Object boundaries and sites are distinguished from the spatial regions which they occupy at any given time
+| as follows:
+|
+| 1. Object boundaries and sites move when their material host moves, and they change shape or size when their
+|    material host changes shape or size.
+| 2. Spatial regions are, by definition, at rest relative to the pertinent coordinate frame.
+| --------
+|
+abstract class Spatial_region
+    is_a Independent_continuant
+
+end
+

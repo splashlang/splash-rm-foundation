@@ -1,0 +1,56 @@
++-------------------------------------------------------------------------------------
+|    description:: Material_entity_kind class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| Close synonym for BFO: Material entity, defined as follows:
+| --------
+| ELUCIDATION: A material entity is an independent continuant that has some portion of matter as
+| proper or improper continuant part. [019-002].
+|
+| EXAMPLES: a human being, the undetached arm of a human being, an aggregate of human beings.
+|
+| Every material entity is localized in space.
+| Every material entity can move in space.
+|
+| AXIOM: Every entity which has a material entity as continuant part is a material entity. [020-002]
+| AXIOM: if b is a material entity, then there is some temporal interval
+| --------
+|
+abstract class Material_entity
+    is_a Materially_dependent_entity
+
+feature_group("attributes")
+
+    |
+    | Primary identifier of this object in enterprise / institutional inventory system.
+    |
+    prop identifier : String ;
+
+    |
+    | Other identifiers of this object in previous / other enterprise / institutional
+    | inventory or tracking systems.
+    |
+    prop other_identifiers :? List<Info_item> ;
+
+    |
+    | Accidental attributes of the individual entity, e.g. customisations, modifications.
+    |
+    prop individual_attributes :? List<Info_item> ;
+
+    |
+    | Information on the use, cleaning, etc of the entity.
+    |
+    prop use_details :? List<Info_item> ;
+
+end
+
+

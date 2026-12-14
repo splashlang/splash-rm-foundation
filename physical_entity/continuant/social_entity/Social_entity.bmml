@@ -1,0 +1,56 @@
++-------------------------------------------------------------------------------------
+|    description:: Social_entity class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+|
+| Abstract notion of any entity in a social environment, i.e. business, research,
+| familial or other. Social entities may include parties (i.e. Persons, Organisations
+| etc.); any legal entity such as a company, contract, property, asset; trademarks;
+| Intellectual Property and so on.
+|
+| Social entities are generally assigned identifiers within various social systems, such as
+| within national and state governments, health systems and so on.
+|
+abstract class Social_entity
+    is_a Independent_continuant
+
+|
+| Parent of Entity and relationships needing real-world and system identifiers. Also
+| provides `items`, which will usually be a residual data hierarchy in descendant classes
+| that add more specific properties.
+|
+feature_group("identifiers")
+
+    |
+    | Real world identifiers assigned to the current Entity, e.g. in government social security,
+    | tax or health registries.
+    | TODO: probably needs to be tightened to a more rigid type
+    |
+    prop identifiers :? List<Info_item> ;
+
+    |
+    | Identifiers of this element in IT systems, e.g. EMR, PAS etc. Each identifier
+    | identifies this element in particular external system. For a Person Entity for example, there
+    | may be a distinct identifier in one or more other EMR systems that are linked to the
+    | current system.
+    | TODO: probably needs to be tightened to a more rigid type
+    |
+    prop system_identifiers :? List<Info_item> ;
+
+feature_group("attributes")
+
+    |
+    | Outgoing relationships of this Entity, grouped by logical relationship type.
+    |
+    prop relationships :? List<Social_entity_relationship_group> ;
+
+end
+

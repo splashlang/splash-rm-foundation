@@ -1,0 +1,30 @@
++-------------------------------------------------------------------------------------
+|    description:: Independent_continuant_kind class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| Kind-level class for BFO:Independent continuant, defined as follows:
+| --------
+| DEFINITION: b is an independent continuant = Def. b is a continuant which is such that there is no
+| c and no t such that b s-depends_on c at t. [017-002].
+|
+| EXAMPLES: an atom, a molecule, an organism, a heart, a chair, the bottom right portion of a human
+| torso, a leg; the interior of your mouth; a spatial region; an orchestra.
+|
+| AXIOM: For every independent continuant b and time t during the region of time spanned by its
+| life, there are entities which s-depends_on b during t. [018-002]
+| --------
+|
+abstract class Independent_continuant
+    is_a Continuant
+
+end
+

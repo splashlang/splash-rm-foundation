@@ -1,0 +1,39 @@
++-------------------------------------------------------------------------------------
+|    description:: Fiat_line class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| A line on / within a Material entity. Synonym for BFO: 1-D Continuant Fiat Boundary, defined as:
+|
+| --------
+| ELUCIDATION: a one-dimensional continuant fiat boundary is a continuous fiat line whose location is defined in
+| relation to some material entity. [032-001]
+|
+| EXAMPLES: The Equator, all geopolitical boundaries, all lines of latitude and longitude, the median sulcus
+| of your tongue, the line separating the outer surface of the mucosa of the lower lip from the outer surface
+| of the skin of the chin.
+|
+| To say that a one-dimensional continuant fiat boundary is continuous is to assert that it includes no gaps
+| (thus it is a single straight or curved line).
+| --------
+|
+abstract class Fiat_line
+    is_a Material_location
+
+feature_group("attributes")
+
+    |
+    | True if the line topologically encloses a finite surface area.
+    |
+    prop is_closed : Boolean ;
+
+end
+

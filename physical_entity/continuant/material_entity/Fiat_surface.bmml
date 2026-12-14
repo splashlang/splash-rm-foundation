@@ -1,0 +1,38 @@
++-------------------------------------------------------------------------------------
+|    description:: Fiat_surface class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| A surface on / within a Material entity. Synonym for BFO: 2-D Continuant Fiat Boundary, defined as:
+|
+| --------
+| ELUCIDATION: a two-dimensional continuant fiat boundary (surface) is a self-connected fiat surface whose
+| location is defined in relation to some material entity. [033-001].
+|
+| ‘Self-connected’ is to be understood in the usual topological sense: thus an entity b is self-connected
+| if and only if: given any two points in b, a continuous line can be traced in b which connects these points.
+|
+| From this it follows that a two-dimensional continuant fiat boundary (surface) may have holes, as for example
+| in the case of the surface of one side of a compact disk.
+| --------
+|
+abstract class Fiat_surface
+    is_a Material_location
+
+feature_group("attributes")
+
+    |
+    | True if the surface topologically encloses a volume.
+    |
+    prop is_closed : Boolean ;
+
+end
+

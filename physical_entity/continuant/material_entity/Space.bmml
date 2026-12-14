@@ -1,0 +1,40 @@
++-------------------------------------------------------------------------------------
+|    description:: Space class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| A space, i.e. cavity, formed by a Materal object structure. Near synonym of BFO:Site, defined as:
+| --------
+| ELUCIDATION: b is a site means: b is a three-dimensional immaterial entity that is (partially or wholly) bounded
+| by a material entity or it is a three-dimensional immaterial part thereof. [034-002]
+|
+| AXIOM: Every site occupies_spatial_region some three-dimensional spatial region at every time at which it exists.
+| [153-001]
+|
+| EXAMPLES: a hole in the interior of a portion of cheese, a rabbit hole, the interior of your bedroom, the
+| Grand Canyon, the Piazza San Marco, an air traffic control region defined in the airspace above an airport,
+| the interior of a kangaroo pouch, your left nostril (a fiat part – the opening – of your left nasal cavity),
+| the lumen of your gut, the hold of a ship.
+| --------
+|
+class Space
+    is_a Object_extension
+
+feature_group("attributes")
+
+    |
+    | Parts of a Space may only be other Spaces, that are wholly part of the owning Space.
+    |
+    prop parts :? List<Space> ;
+
+end
+
+

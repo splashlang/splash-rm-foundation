@@ -1,0 +1,94 @@
++-------------------------------------------------------------------------------------
+|    description:: Composition class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+|
+| Commit container for one collection of statements, relating to one Situation, that
+| is added to a historical record relating to a subject (i.e. case).
+|
+| FIXME: find another name; e.g. Activity_record, Event_record; Statement_bundle...
+|
+class Composition
+    is_a Locatable
+
+feature_group("attributes")
+
+    |
+    | Category of this Composition.
+    |
+    prop category : Terminology_code «splash.Composition_category» ;
+
+    |
+    | Legally responsible author of the content of this Composition;
+    | target type = Party
+    |
+    prop author : Entity_ref<Agent> ;
+
+    |
+    | Situational context that produced this Composition. Will usually be
+    | instantiated as a descendant Situation type.
+    |
+    | FIXME: potentially should be an Entity_ref_node, pointing to a shared
+    | Situation object, e.g. a Service event.
+    |
+    prop context :? Social_situation ;
+
+    |
+    | Translations of the resource, keyed by language code
+    |
+    prop content : List<Content_item> ;
+
+feature_group("infrastructure")
+
+    |
+    | Uuid of this Composition.
+    |
+    prop uid : Uuid ;
+
+    |
+    | Language of this Composition.
+    |
+    prop language : Terminology_code «iso.iso_639-1» ;
+
+    |
+    | Territory in which this Composition was created.
+    |
+    prop territory : Terminology_code «iso.iso_3166-1-alpha2» ;
+
+
+    |
+    | Return items at a path, assuming it exists. Always returns a container,
+    | even if there is only one item.
+    |
+    func items_at_path (a_path: String) : List<Pathable>
+        ;
+
+    |
+    | True if this node has the path below it `a_path`.
+    |
+    func has_path (a_path: String) : Boolean
+        ;
+
+    |
+    | True if there is an item at path `a_path`.
+    |
+    func has_item_at_path (a_path: String) : Boolean
+        ;
+
+    |
+    | Parent of this node in a compositional hierarchy.
+    |
+    prop parent : Locatable ;
+end
+
+
+
+

@@ -1,0 +1,34 @@
++-------------------------------------------------------------------------------------
+|    description:: Observation type representing a one-off (point in time) direct measurement of a 
+|                  continuant e.g. skin colour or event e.g. loss of consciousness. The moment when
+|                  the measurement is made is the same time as when the observation result is asserted.
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+|
+| Single point in time Measurement.
+|
+class Point_measurement
+    is_a Measurement
+
+feature_group ("attributes")
+
+    |
+    | Focal data of the Measurement.
+    |
+    prop data : List<Info_node> ;
+
+    |
+    | Subject state, i.e. variables that may affect interpretation of the primary data.
+    |
+    prop state : List<Info_node> ;
+
+end
+

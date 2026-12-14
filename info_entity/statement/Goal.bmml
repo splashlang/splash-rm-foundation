@@ -1,0 +1,30 @@
++-------------------------------------------------------------------------------------
+|    description:: Entry type representing Goals.
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH domain model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+
+|
+| A Goal is a characterisation of an intended future state of the subject, expressed in terms
+| of future values (targets) of various observables.
+|
+class Goal
+    is_a Statement
+
+feature_group ("attributes")
+
+    |
+    | Set of targets for this goal.
+	| TODO: or leave to archetyping
+    |
+    prop data : List<Goal_target<Data_value>> ;
+
+end
+

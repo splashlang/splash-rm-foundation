@@ -1,0 +1,49 @@
++-------------------------------------------------------------------------------------
+|    description:: Content_item class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+
+|
+| Abstract parent of items that may be content within a Composition.
+|
+abstract class Content_item 
+    is_a Locatable
+
+feature_group("infrastructure")
+
+    |
+    | Return items at a path, assuming it exists. Always returns a container,
+    | even if there is only one item.
+    |
+    func items_at_path (a_path: String) : List<Pathable>
+        ;
+
+    |
+    | True if this node has the path below it `a_path`.
+    |
+    func has_path (a_path: String) : Boolean
+        ;
+
+    |
+    | True if there is an item at path `a_path`.
+    |
+    func has_item_at_path (a_path: String) : Boolean
+        ;
+
+    |
+    | Parent of this node in a compositional hierarchy.
+    |
+    prop parent : Locatable ;
+end
+
+
+
+

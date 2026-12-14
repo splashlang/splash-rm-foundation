@@ -1,0 +1,48 @@
++-------------------------------------------------------------------------------------
+|    description:: Entry subtype representing a performed Action.
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH domain model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+|
+| Kind of Care statement reporting the performance of some Action, e.g. a medication
+| administration, provision of educational material, running of a lab test.
+|
+abstract class Action
+    is_a Statement
+
+feature_group ("attributes")
+
+    |
+    | Uuid of the generating Order object.
+    |
+    prop order_uid : String ;
+
+    |
+    | Identifier of the Activity within the Order.
+    |
+    prop activity_id : String ;
+	
+    |
+    | Optional duration of the Action.
+    |
+    prop duration :? Duration ;
+
+	|
+    | Structured description of the Action.
+    |
+    prop description : List<Info_item> ;
+
+	|
+    | Transition in the state machine of the Order achieved by this Action.
+    |
+    prop state_transition :? Order_state_transition ;
+
+end
+

@@ -1,0 +1,33 @@
++-------------------------------------------------------------------------------------
+|    description:: Object_aggregate class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| BFO definition:
+| --------
+| DEFINITION: b member_part_of c at t =Def. b is an object & there is at t a mutually exhaustive and pairwise
+| disjoint partition of c into objects x1, ..., xn (for some n > 1) with b = xi for some 1 ≤ i ≤ n. [026-004].
+|
+| DOMAIN: object
+| RANGE: object aggregate
+| THEOREM: if b member_part_of c at t then b continuant_part_of c at t. [104-001]
+| EXAMPLES: each tree in a forest is a member_part of the forest; each piece in a chess set is a member part of
+| the chess set; each Beatle in the collection called The Beatles is a member part of The Beatles.
+|
+| ELUCIDATION: b is an object aggregate means: b is a material entity consisting exactly of a plurality of
+| objects as member_parts at all times at which b exists. [025-004]
+| --------
+|
+class Object_aggregate
+    is_a Material_entity
+
+end
+

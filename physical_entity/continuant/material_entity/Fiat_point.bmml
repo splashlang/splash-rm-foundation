@@ -1,0 +1,28 @@
++-------------------------------------------------------------------------------------
+|    description:: Fiat_point class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| A point on / within a Material entity. Synonym for BFO: 0-D Continuant Fiat Boundary, defined as:
+|
+| --------
+| ELUCIDATION: a zero-dimensional continuant fiat boundary is a fiat point whose location is defined in relation
+| to some material entity. [031-001]
+|
+| EXAMPLES: the geographic North Pole; the quadripoint where the boundaries of Colorado, Utah, New Mexico,
+| and Arizona meet, the point of origin of some spatial coordinate system.
+| --------
+|
+class Fiat_point
+    is_a Material_location
+
+end
+

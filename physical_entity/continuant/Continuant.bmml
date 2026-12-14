@@ -1,0 +1,34 @@
++-------------------------------------------------------------------------------------
+|    description:: Continuant_kind class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| Kind-level class for BFO:Continuant, defined as:
+| --------
+| ELUCIDATION: A continuant is an entity that persists, endures, or continues to exist through time
+| while maintaining its identity. [008-002]
+| Continuants include also spatial regions. Material entities (continuants) can preserve their identity
+| even while gaining and losing material parts.
+|
+| Continuants are contrasted with occurrents, which unfold themselves in successive temporal parts or phases [60].
+|
+| AXIOM: if b is a continuant and if, for some t, c is continuant_part of b at t, then c is a continuant.
+| [009-002]
+|
+| AXIOM: if b is a continuant and if, for some t, c has_continuant_part b at t, then c is a continuant.
+| [126-001]
+| --------
+|
+abstract class Continuant
+    is_a Physical_entity
+
+end
+

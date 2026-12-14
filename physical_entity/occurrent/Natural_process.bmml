@@ -1,0 +1,26 @@
++-------------------------------------------------------------------------------------
+|    description:: Process class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| Natural Processes are assumed to occur naturally, and to be driven by interactions
+| between materials, spaces, etc. that are due to their natural dispositions, e.g.
+| chemical, climatic etc. A natural process may have been set up by Agents, with a
+| purpose in mind, for example, to make beer in a fermenter.
+|
+| TODO: elaborate.
+|
+abstract class Natural_process
+    is_a Process
+
+end
+
+

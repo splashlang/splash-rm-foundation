@@ -1,0 +1,35 @@
++-------------------------------------------------------------------------------------
+|    description:: Persona class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+|
+| A persona of a real world Agent, defined in terms capabilities. A Persona usually corresponds
+| to a recognisable real-world role (in a group or organisation), or job type. The inherited
+| `name` field may be used to contain the Persona name, which is usually a 'type' of role,
+| such as 'orthopedic surgeon', 'principal chorus singer', 'primary school teacher'.
+|
+class Persona
+    is_a Agent
+
+feature_group("attributes")
+
+    |
+    | Reference to the Agent of whom / which this is social / business Persona.
+    |
+    prop performer : Object_ref<Agent> ;
+
+    |
+    | Capabilities of the Persona.
+    |
+    prop capabilities :? List<Info_item> ;
+
+end
+

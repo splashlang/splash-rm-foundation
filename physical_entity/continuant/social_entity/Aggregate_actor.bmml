@@ -1,0 +1,27 @@
++-------------------------------------------------------------------------------------
+|    description:: Aggregate_agent class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+|
+| An Agent that takes the form of an aggregate of individual agents, e.g. a team or club.
+|
+abstract class Aggregate_actor
+    is_a Actor
+
+feature_group("attributes")
+
+    |
+    | Extract members, including recursively, from `relationships`.
+    |
+    func members : List<Actor> ;
+
+end
+

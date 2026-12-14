@@ -1,0 +1,29 @@
++-------------------------------------------------------------------------------------
+|    description:: Org_entity class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+|
+| An organisational entity, i.e. any part of an Organisation right up to the organisation 
+| itself. Generally has subordinate units.
+|
+abstract class Org_entity
+    is_a Aggregate_actor
+
+feature_group("attributes")
+
+    |
+    | Extract sub-ordinate org units from relationships.
+    |
+    func units : List<Org_unit> ;
+
+end
+
+

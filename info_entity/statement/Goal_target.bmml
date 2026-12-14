@@ -1,0 +1,38 @@
++-------------------------------------------------------------------------------------
+|    description:: Type representing Goal target.
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH domain model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+import org.splashform:foundation ;
+
+
+|
+| A Goal target expresses a desired value or state of some monitorable observable in the subject.
+|
+class Goal_target<T: Data_value>
+
+feature_group ("attributes")
+
+    |
+    | Name of the target.
+    |
+    prop name : Text ;
+
+    |
+    | Target value. May be of any type.
+    |
+    prop value : T ;
+
+    |
+    | Tming for attaining the target.
+    |
+    prop timing : Timing ;
+
+end
+

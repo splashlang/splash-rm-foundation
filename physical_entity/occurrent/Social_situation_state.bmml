@@ -1,0 +1,36 @@
++-------------------------------------------------------------------------------------
+|    description:: Service_event_state class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH data value model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+|
+| Enumeration of states in a lifecycle state machine for a 'situation', which
+| is understood as an intentional work episode / event.
+|
+enumeration Social_situation_state
+    base_type String
+
+values
+
+    planned ("planned");
+
+    in_progress ("in_progress");
+
+    on_hold ("on_hold");
+
+    completed ("completed");
+
+    abandoned ("abandoned");
+
+    cancelled ("cancelled");
+
+end
+
+

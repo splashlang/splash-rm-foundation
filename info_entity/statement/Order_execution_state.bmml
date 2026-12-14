@@ -1,0 +1,43 @@
++-------------------------------------------------------------------------------------
+|    description:: Order_execution_state enumeration
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH Care model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+|
+| States of state machine for state of an Order over the course of its execution.
+| 
+| Take from {openehr_rm_ehr_ism}[openEHR Instruction State Machine^]
+|
+enumeration Order_execution_state
+    base_type String
+
+values
+
+    osm_initial ("initial");
+
+    osm_planned ("planned");
+
+    osm_postponed ("postponed");
+
+    osm_cancelled ("cancelled");
+
+    osm_active ("active");
+
+    osm_suspended ("suspended");
+
+    osm_completed ("completed");
+
+    osm_aborted ("aborted");
+
+    osm_expired ("expired");
+
+end
+
+

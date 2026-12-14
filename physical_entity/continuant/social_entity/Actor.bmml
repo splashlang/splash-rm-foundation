@@ -1,0 +1,34 @@
++-------------------------------------------------------------------------------------
+|    description:: Agent class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+
+|
+| Autonomous agent, i.e. a real world actor with agency, goal-directed behaviour.
+|
+abstract class Actor
+    is_a Agent
+
+feature_group("attributes")
+
+    |
+    | Personas in which this Agent may function, generally professional or other
+    | capability-based roles, such as physician, opera singer, physics teacher etc.
+    |
+    prop personas :? List<Persona> ;
+
+    |
+    | Languages via which this Agent communicates.
+    |
+    prop languages :? List<Info_item> ;
+
+end
+

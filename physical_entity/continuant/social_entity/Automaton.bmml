@@ -1,0 +1,22 @@
++-------------------------------------------------------------------------------------
+|    description:: Automaton class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+
+|
+| An individual Agent type that is a non-human autonomous entity, e.g. an AI agent,
+| a robot.
+|
+class Automaton
+    is_a Individual_actor
+
+end
+

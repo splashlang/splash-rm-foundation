@@ -1,0 +1,61 @@
++-------------------------------------------------------------------------------------
+|    description:: Statement class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+|
+| Abstract parent of Statement types.
+|
+abstract class Statement
+    is_a Content_item
+
+feature_group("infrastructure")
+
+    |
+    | Uuid of this Statement. 
+    |
+    prop uid : Uuid ;
+
+    |
+    | Language of this Statement, if different from the owning Composition.
+    |
+    prop language :? Terminology_code «iso.iso_639-1» ;
+
+feature_group("attributes")
+
+    |
+    | Situation details for the event which this statement reports.
+    |
+    | TODO: consider whether this should be an Entity_ref
+    |
+    prop situation : Investigator_situation ;
+
+    |
+    | Reference to an Order that caused the act generating this Statement.
+    |
+    prop related_order :? Statement_ref<Order> ;
+
+	|
+    | Qualifying information relating to the focal items of the statement. Qualifiers
+    | are non meaning-modifying, i.e. not required for correct interpretation
+    | of the focal data.
+    |
+    prop qualifiers :? List<Info_item> ;
+
+    |
+    | Comments.
+    |
+    prop comment :? Text ;
+
+end
+
+
+
+

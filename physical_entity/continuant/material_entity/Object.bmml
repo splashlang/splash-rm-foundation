@@ -1,0 +1,44 @@
++-------------------------------------------------------------------------------------
+|    description:: Object_kind class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation;
+
+|
+| An Object that is Materially independent and self-connected. Synonym for BFO:Object, defined as:
+| --------
+| We consider three candidate groups of examples of objects in the BFO sense, namely:
+|
+| 1. organisms, cells and potentially also biological entities of certain other sorts, including organs
+| 2. portions of solid matter such as rocks and lumps of iron
+| 3. engineered artifacts such as watches and cars.
+|
+| Material entities under all of these headings are all causally relatively isolated entities in Ingarden’s
+| sense [47, 13]. This means that they are both structured through a certain type of causal unity and maximal
+| relative to this type of causal unity.
+|
+| To say that b is causally unified means:
+| b is a material entity which is such that its material parts are tied together in such a way that, in
+| environments typical for entities of the type in question,
+|
+| if c, a continuant part of b that is in the interior of b at t, is larger than a certain threshold size
+| (which will be determined differently from case to case, depending on factors such as porosity of external
+| cover) and is moved in space to be at t' at a location on the exterior of the spatial region that had been
+| occupied by b at t, then either b’s other parts will be moved in coordinated fashion or b will be damaged
+| (be affected, for example, by breakage or tearing) in the interval between t and t'.
+|
+| causal changes in one part of b can have consequences for other parts of b without the
+| mediation of any entity that lies on the exterior of b.
+| --------
+|
+class Object
+    is_a Object_extension
+
+end
+

@@ -1,0 +1,27 @@
++-------------------------------------------------------------------------------------
+|    description:: Party_relationship class
+|    documentation:: https://splashlang.org
+|    keywords::    SPLASH foundation model
+|    author::      Thomas Beale <thomas.beale@splashform.org>
+|    support::     https://github.com/splashlang/splashlang-bmm/issues
+|    copyright::   Copyright (c) 2025- SPLASHFORM <https://www.splashform.org>
+|    license::     Apache 2.0 <http://www.apache.org/licenses/LICENSE-2.0.html>
++-------------------------------------------------------------------------------------
+
+import org.splashform:representation ;
+
+|
+| Relationship between two Parties.
+|
+class Agent_relationship
+    is_a Social_entity_relationship
+
+feature_group("attributes")
+
+    |
+    | The Accountability (part of a Party) scoping the relationship.
+    |
+    ref scoper : Accountability ;
+
+end
+
