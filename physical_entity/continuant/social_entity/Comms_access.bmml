@@ -21,7 +21,7 @@ feature_group("attributes")
     |
     | Purpose of access, e.g. 'work'; 'after hours'.
     |
-    prop purpose : Terminology_code «splash.Business_access_purpose» ;
+    prop purpose : Terminology_code «splash.business_access_purpose» ;
 
     |
     | Timing of access. May be certain days of week and times; or days or times only.

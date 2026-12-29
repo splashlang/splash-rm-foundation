@@ -22,7 +22,7 @@ feature_group("attributes")
     |
     | Comms protocol of access, e.g. 'voice', 'email', 'chat', 'video' etc
     |
-    prop protocol : Terminology_code «splash.Comms_protocol» ;
+    prop protocol : Terminology_code «splash.comms_protocol» ;
 
     |
     | Comms platform, may be a commercial technology e.g. gmail, WhatsApp, etc.
